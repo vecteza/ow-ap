@@ -19,3 +19,7 @@
 | 2026-12-01 | Photo | Mobile Phone Stand | Bestseller / social proof: 2,500+ sold (post 24786) | posters/2026-12/13-bestseller-mobile-phone-stand.jpg | kit/products/openwood-mobile-phone-stand/02.jpg (01.jpg = legacy kit/img/phone.jpg, treat as used) |
 | 2026-12-03 | Photo | Modular Desk Shelf | Customer review (Rameez, 5★, review 67768) (post 24787) | posters/2026-12/14-review-modular-desk-shelf.jpg | kit/products/modular-desk-shelf/14.webp + customer photos kit/reviews/modular-desk-shelf/rameezbaig-02.jpeg, -03.jpeg, -04.jpeg |
 | 2026-12-05 | Photo | Wavy Coffee & Ergonomic Floor Study Table | Room setup: floor seating (post 24788) | posters/2026-12/15-floor-seating-wavy-table.jpg | kit/products/wavy-coffee-ergonomic-floor-study-table/01.png |
+| 2026-12-08 | Photo | 12.12 Sale | Sale teaser: coming 9 Dec (post 24837, scheduled outside the weekly task, logged retroactively) | (uploaded directly: 12-12-sale-coming.jpg) | not from kit/products |
+| 2026-12-09 (9:00 AM) | Photo | 12.12 Sale | Sale live: spend more, save more (post 24838, logged retroactively) | (uploaded directly: 12-12-sale-live.jpg) | not from kit/products |
+| 2026-12-10 | Photo | Flat Pack Desk With Storage & Cable Management | Problem/solution: clear desk, hidden cables (post 24869) | posters/2026-12/16-clear-desk-flat-pack-desk-storage.jpg | kit/products/flat-pack-desk-with-storage-cable-management/01.png |
+| 2026-12-12 (10:00 AM) | Photo | 12.12 Sale | Sale last day (post 24839, logged retroactively) | (uploaded directly: 12-12-sale-last-day.jpg) | not from kit/products |
