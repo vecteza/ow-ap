@@ -23,3 +23,7 @@
 | 2026-12-09 (9:00 AM) | Photo | 12.12 Sale | Sale live: spend more, save more (post 24838, logged retroactively) | (uploaded directly: 12-12-sale-live.jpg) | not from kit/products |
 | 2026-12-10 | Photo | Flat Pack Desk With Storage & Cable Management | Problem/solution: clear desk, hidden cables (post 24869) | posters/2026-12/16-clear-desk-flat-pack-desk-storage.jpg | kit/products/flat-pack-desk-with-storage-cable-management/01.png |
 | 2026-12-12 (10:00 AM) | Photo | 12.12 Sale | Sale last day (post 24839, logged retroactively) | (uploaded directly: 12-12-sale-last-day.jpg) | not from kit/products |
+| 2026-12-14 | Photo | Notebook Stand | Bestseller / social proof: 1,600+ sold (post 24974) | posters/2026-12/17-bestseller-notebook-stand.jpg | kit/products/openwood-notebook-stand/01.png |
+| 2026-12-16 | Photo | Under Desk Cable Management Tray | Customer review (Waqar, 5★, review 71803) (post 24975) | posters/2026-12/18-review-cable-tray.jpg | kit/products/under-desk-cable-management-tray/04.png + customer photos kit/reviews/under-desk-cable-management-tray/architectwaqar92-01.jpeg, -03.jpeg, -04.jpeg |
+| 2026-12-18 | Photo | Kids Modular Bed | Kids range: their own bed, rounded edges (post 24976) | posters/2026-12/19-kids-modular-bed.jpg | kit/products/kids-modular-bed/01.webp |
+| 2026-12-20 | Photo | XL Built-In Desk | Room setup: room for the whole setup (post 24977) | posters/2026-12/20-room-setup-xl-built-in-desk.jpg | kit/products/openwood-xl-built-in-desk/01.png |
