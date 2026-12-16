@@ -9,6 +9,7 @@ Everything the weekly posting task needs. Posters are 1080x1350 PNG/JPG feed ima
 - Layout reference: `gen.py` (6 finished poster designs). Reuse its `doc()` helper and card/pill styles.
 
 ## Rules (from Usman)
+- Materials: white/black panels are laminated MDF with smooth brown wood-grain edge banding, never layered plywood edges. Describe them that way in prompts and captions. Metal parts are textured black (or white) powder coat.
 - No prices on posters by default. Use social proof ("1,200+ sold"), benefits, "openwood.pk". Prices only when the price itself is the hook (e.g. "Desk upgrades under Rs 3,000"); then check them against the live store.
 - Videos/Reels: no watermark overlay; put a ~3 s OpenWood end splash (`reel/splash-template.html`) at the end, with a 0.5 s crossfade and the audio fading out.
 - Reels get a 1080x1920 cover (`reel/cover-template.html`); keep text inside the middle 1080x1350 (grid crop).
