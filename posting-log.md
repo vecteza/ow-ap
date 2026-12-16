@@ -27,3 +27,4 @@
 | 2026-12-16 | Photo | Under Desk Cable Management Tray | Customer review (Waqar, 5★, review 71803) (post 24975) | posters/2026-12/18-review-cable-tray.jpg | kit/products/under-desk-cable-management-tray/04.png + customer photos kit/reviews/under-desk-cable-management-tray/architectwaqar92-01.jpeg, -03.jpeg, -04.jpeg |
 | 2026-12-18 | Photo | Kids Modular Bed | Kids range: their own bed, rounded edges (post 24976) | posters/2026-12/19-kids-modular-bed.jpg | kit/products/kids-modular-bed/01.webp |
 | 2026-12-20 | Photo | XL Built-In Desk | Room setup: room for the whole setup (post 24977) | posters/2026-12/20-room-setup-xl-built-in-desk.jpg | kit/products/openwood-xl-built-in-desk/01.png |
+| 2026-12-17 | Photo | Modular Office Table | Steel frame, zero wobble (Nano Banana 3, ElevenLabs gen ls0LOx0HIuxeOdVT0yxj) (post 25031, scheduled outside the weekly task) | (uploaded directly: modular-office-table-steel-frame.jpg) | kit/shoots/modular-office-table/front.jpg |
