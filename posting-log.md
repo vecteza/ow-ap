@@ -28,3 +28,7 @@
 | 2026-12-18 | Photo | Kids Modular Bed | Kids range: their own bed, rounded edges (post 24976) | posters/2026-12/19-kids-modular-bed.jpg | kit/products/kids-modular-bed/01.webp |
 | 2026-12-20 | Photo | XL Built-In Desk | Room setup: room for the whole setup (post 24977) | posters/2026-12/20-room-setup-xl-built-in-desk.jpg | kit/products/openwood-xl-built-in-desk/01.png |
 | 2026-12-17 | Photo | Modular Office Table | Steel frame, zero wobble (Nano Banana 3, ElevenLabs gen ls0LOx0HIuxeOdVT0yxj) (post 25031, scheduled outside the weekly task) | (uploaded directly: modular-office-table-steel-frame.jpg) | kit/shoots/modular-office-table/front.jpg |
+| 2026-12-21 | Photo | Monitor Stand 2.0 Desk Shelf | Bestseller / social proof: 500+ sold (post 25058) | posters/2026-12/21-bestseller-monitor-stand-2.jpg | kit/products/monitor-stand-desk-shelf/07.jpg (01.jpg = legacy kit/img/monitor.jpg, treat as used) |
+| 2026-12-23 | Photo | Modular Metal Shelf 7 Tier | Small space: short on space? build upward (post 25059) | posters/2026-12/22-small-space-modular-metal-shelf.jpg | kit/products/modular-metal-shelf-7-tier/01.png |
+| 2026-12-25 | Photo | Baby Crib Built-in Bed | Kids range: cosy crib, no screws no tools (post 25060) | posters/2026-12/23-kids-baby-crib-built-in-bed.jpg | kit/products/baby-crib-built-in-bed/01.png |
+| 2026-12-27 | Photo | Dual Side Built-in Desk | Room setup: one desk, two workspaces (post 25061) | posters/2026-12/24-room-setup-dual-side-built-in-desk.jpg | kit/products/dual-side-built-in-desk/02.png |
