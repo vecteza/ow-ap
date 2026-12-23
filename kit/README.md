@@ -6,7 +6,20 @@ Everything the weekly posting task needs. Posters are 1080x1350 PNG/JPG feed ima
 - Colours: ink #141110 · cream #f4efe8 · red #d6332a · mute #6b625b
 - Font: Plus Jakarta Sans (`jak.woff2`, weights 200–800). Headlines 800, tight letter-spacing (-.04em).
 - Logo: `logo.svg` (recolour the fill: ink on light, white on dark).
-- Layout reference: `gen.py` (6 finished poster designs). Reuse its `doc()` helper and card/pill styles.
+- Layout reference: posters 25–28 (`gen_2026-12-28.py`), see "Poster style" below. `gen.py` and the older `gen_*.py` files are the previous style: use them only for code helpers and for the review-post collage.
+
+## Poster style (from Usman, 23 Dec 2026)
+Approved references, look at all four before designing:
+`posters/2026-12/25-ready-in-30-laptop-table-xl.jpg`, `posters/2026-12/26-new-year-harmony-desk.jpg`, `posters/2027-01/27-chai-homework-round-coffee-table.jpg`, `posters/2027-01/28-upstairs-2-tier-book-shelf.jpg`.
+
+- **One idea per poster.** Start from a short line that is true of that product only (30 seconds to set up; chai at 5, homework at 6; your desk has an upstairs). Then pick the layout that shows that idea.
+- **A different layout for every post.** No two posters in a week share a layout, and don't repeat a layout from the last ~4 weeks. Do not copy 25–28 with the product swapped: match their quality and simplicity, not their arrangement.
+- **Vary the background** across the week: brand red, cream, ink, a full-bleed photo, or a deep colour taken from the product photo.
+- **Few words, very large type.** One headline, the product name, one short fact line (sizes or colours), logo and openwood.pk. No feature lists, icon rows, pills, cards or badges; benefits go in the caption.
+- **The product is the hero:** large, real gallery photo or a clean cut-out of it (save cut-outs in `kit/cut/`). Let the type and product interact (overlap, sit behind, point at a part) when it helps the idea. Never redraw or alter the product itself.
+- **Facts must be true** in the live product data (sizes, colours, setup, sold count).
+- **Check at full size:** clean cut-out edges, no cropped faces, no text touching the product or the poster edge, no headline breaking mid-word, no other brand's logo visible.
+- Review posts keep the customer-photo collage rule below, but with the same large type and low clutter.
 
 ## Rules (from Usman)
 - Materials: white/black panels are laminated MDF with smooth brown wood-grain edge banding, never layered plywood edges. Describe them that way in prompts and captions. Metal parts are textured black (or white) powder coat.
