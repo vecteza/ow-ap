@@ -35,5 +35,6 @@
 | 2026-12-25 | Reel | Modular Office Table | Desk assembles itself, close-ups, day turns to evening: arrives in parts, stands as one (post 25137) | posters/2026-12/modular-office-table-reel-v5-real.mp4 | 3D scene, photos and clips made in Google Flow |
 | 2026-12-29 | Photo | Built-in Laptop Table XL | Big number: 30 seconds to set up, zero tools (post 25097) | posters/2026-12/25-ready-in-30-laptop-table-xl.jpg | kit/products/built-in-laptop-table-xl/08.png |
 | 2026-12-31 | Photo | Harmony Desk | New Year: 2027 starts at this desk (post 25098) | posters/2026-12/26-new-year-harmony-desk.jpg | kit/products/harmony-desk/08.png |
+| 2027-01-01 | Reel | Modular Office Table | Clean lines, clear head: front, frame, tray, overhead, full room (post 25140) | posters/2027-01/modular-office-table-reel-real.mp4 | 3D scene, photos and clips made in Google Flow |
 | 2027-01-02 | Photo | Round Coffee Table | One table, two uses: chai at 5, homework at 6 (post 25099) | posters/2027-01/27-chai-homework-round-coffee-table.jpg | kit/products/multipurpose-round-table/07.png, 08.png |
 | 2027-01-04 | Photo | 2 Tier Book Shelf | Your desk has an upstairs (post 25100) | posters/2027-01/28-upstairs-2-tier-book-shelf.jpg | kit/products/modular-2-tier-book-shelf-storage-rack/03.png |
